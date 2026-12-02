@@ -228,6 +228,23 @@ def load_brazil_states_geojson():
 # Sidebar Controls & Global Filters
 # ---------------------------------------------------------
 with st.sidebar:
+    # System & API Status Indicator
+    api_base_url = os.getenv("OLIST_API_URL", "http://127.0.0.1:8000").rstrip("/")
+    with st.expander("⚡ System Status", expanded=False):
+        try:
+            resp = requests.get(f"{api_base_url}/api/v1/health", timeout=1.0)
+            if resp.status_code == 200:
+                health = resp.json()
+                st.success("API: Online")
+                st.caption(
+                    f"Model: {'Loaded' if health.get('model_loaded') else 'Not loaded'} | "
+                    f"RAG: {'Ready' if health.get('rag_loaded') else 'Not loaded'}"
+                )
+            else:
+                st.warning(f"API: HTTP {resp.status_code}")
+        except Exception:
+            st.info("API: Offline (Analytics mode)")
+
     st.markdown("## 🔍 **Filters & Segments**")
     st.caption("Customize time horizons and geographic targets")
 
