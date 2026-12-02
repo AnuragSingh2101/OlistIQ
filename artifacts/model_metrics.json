@@ -1,0 +1,354 @@
+{
+  "best_model": "hist_gradient_boosting",
+  "all_metrics": {
+    "dummy": {
+      "model": "dummy",
+      "accuracy": 0.8708890030832477,
+      "precision": 0.1013856032443393,
+      "recall": 0.04486987735566856,
+      "f1": 0.06220839813374806,
+      "roc_auc": 0.5014549797067124,
+      "confusion_matrix": [
+        [
+          60711,
+          2659
+        ],
+        [
+          6386,
+          300
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9048243587641772,
+          "recall": 0.958040082057756,
+          "f1-score": 0.9306721239853756,
+          "support": 63370.0
+        },
+        "1": {
+          "precision": 0.1013856032443393,
+          "recall": 0.04486987735566856,
+          "f1-score": 0.06220839813374806,
+          "support": 6686.0
+        },
+        "accuracy": 0.8708890030832477,
+        "macro avg": {
+          "precision": 0.5031049810042583,
+          "recall": 0.5014549797067123,
+          "f1-score": 0.4964402610595618,
+          "support": 70056.0
+        },
+        "weighted avg": {
+          "precision": 0.8281458227443411,
+          "recall": 0.8708890030832477,
+          "f1-score": 0.8477877390498385,
+          "support": 70056.0
+        }
+      }
+    },
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "accuracy": 0.583447527692132,
+      "precision": 0.13157549950868,
+      "recall": 0.6008076577924021,
+      "f1": 0.21587489251934652,
+      "roc_auc": 0.6261298141181957,
+      "confusion_matrix": [
+        [
+          36857,
+          26513
+        ],
+        [
+          2669,
+          4017
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9324748266963517,
+          "recall": 0.5816159065804009,
+          "f1-score": 0.7163932514383455,
+          "support": 63370.0
+        },
+        "1": {
+          "precision": 0.13157549950868,
+          "recall": 0.6008076577924021,
+          "f1-score": 0.21587489251934652,
+          "support": 6686.0
+        },
+        "accuracy": 0.583447527692132,
+        "macro avg": {
+          "precision": 0.5320251631025159,
+          "recall": 0.5912117821864015,
+          "f1-score": 0.46613407197884604,
+          "support": 70056.0
+        },
+        "weighted avg": {
+          "precision": 0.8560386484735475,
+          "recall": 0.583447527692132,
+          "f1-score": 0.6686248126503412,
+          "support": 70056.0
+        }
+      }
+    },
+    "hist_gradient_boosting": {
+      "model": "hist_gradient_boosting",
+      "accuracy": 0.6207177115450496,
+      "precision": 0.13712179276615935,
+      "recall": 0.5619204307508227,
+      "f1": 0.22044887780548628,
+      "roc_auc": 0.6285218145113116,
+      "confusion_matrix": [
+        [
+          39728,
+          23642
+        ],
+        [
+          2929,
+          3757
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9313360058138171,
+          "recall": 0.6269212561148808,
+          "f1-score": 0.7493940222773444,
+          "support": 63370.0
+        },
+        "1": {
+          "precision": 0.13712179276615935,
+          "recall": 0.5619204307508227,
+          "f1-score": 0.22044887780548628,
+          "support": 6686.0
+        },
+        "accuracy": 0.6207177115450496,
+        "macro avg": {
+          "precision": 0.5342288992899883,
+          "recall": 0.5944208434328517,
+          "f1-score": 0.48492145004141535,
+          "support": 70056.0
+        },
+        "weighted avg": {
+          "precision": 0.8555378410822219,
+          "recall": 0.6207177115450496,
+          "f1-score": 0.6989125897670835,
+          "support": 70056.0
+        }
+      }
+    }
+  },
+  "feature_schema": {
+    "features": [
+      {
+        "name": "purchase_hour",
+        "type": "numeric",
+        "dtype": "int32"
+      },
+      {
+        "name": "purchase_weekday",
+        "type": "numeric",
+        "dtype": "int32"
+      },
+      {
+        "name": "purchase_month",
+        "type": "numeric",
+        "dtype": "int32"
+      },
+      {
+        "name": "estimated_days",
+        "type": "numeric",
+        "dtype": "float64"
+      },
+      {
+        "name": "items_count",
+        "type": "numeric",
+        "dtype": "int64"
+      },
+      {
+        "name": "num_sellers",
+        "type": "numeric",
+        "dtype": "int64"
+      },
+      {
+        "name": "total_items_price",
+        "type": "numeric",
+        "dtype": "float64"
+      },
+      {
+        "name": "total_freight_value",
+        "type": "numeric",
+        "dtype": "float64"
+      },
+      {
+        "name": "total_payment_value",
+        "type": "numeric",
+        "dtype": "float64"
+      },
+      {
+        "name": "payment_installments_max",
+        "type": "numeric",
+        "dtype": "float64"
+      },
+      {
+        "name": "freight_to_price_ratio",
+        "type": "numeric",
+        "dtype": "float64"
+      },
+      {
+        "name": "primary_category",
+        "type": "categorical",
+        "categories": [
+          "Agro Industria E Comercio",
+          "Alimentos",
+          "Alimentos Bebidas",
+          "Artigos De Festas",
+          "Artigos De Natal",
+          "Arts",
+          "Arts And Crafts",
+          "Audio",
+          "Automotive",
+          "Babies",
+          "Bebidas",
+          "Bed Bath Table",
+          "Beleza Saude",
+          "Books General Interest",
+          "Casa Conforto 2",
+          "Cds Dvds Musicais",
+          "Cine Foto",
+          "Climatizacao",
+          "Computers Accessories",
+          "Consoles Games",
+          "Construcao Ferramentas Construcao",
+          "Construcao Ferramentas Ferramentas",
+          "Construction Tools Garden",
+          "Construction Tools Lighting",
+          "Construction Tools Safety",
+          "Cool Stuff",
+          "Diapers Hygiene",
+          "Dvds Blu Ray",
+          "Electronics",
+          "Eletroportateis",
+          "Fashion Bags Accessories",
+          "Fashion Mens Clothing",
+          "Fashion Roupa Infanto Juvenil",
+          "Fashion Shoes",
+          "Fashion Sport",
+          "Fashion Underwear E Moda Praia",
+          "Fashion Womens Clothing",
+          "Furniture Bedroom",
+          "Furniture Decor",
+          "Furniture Mattress Upholstery",
+          "Home Appliances",
+          "Home Appliances 2",
+          "Home Comfort",
+          "Home Construction",
+          "Home Utilities",
+          "Industria Comercio E Negocios",
+          "Insurance Services",
+          "La Cuisine",
+          "Landline",
+          "Livros Importados",
+          "Malas Acessorios",
+          "Marketplace",
+          "Moveis Cozinha Area De Servico Jantar E Jardim",
+          "Moveis Sala",
+          "Music",
+          "Musical Instruments",
+          "Office Furniture",
+          "Other",
+          "Pc Gamer",
+          "Pcs",
+          "Perfumery",
+          "Pet Shop",
+          "Portable Kitchen Coffee",
+          "Sinalizacao E Seguranca",
+          "Sports Leisure",
+          "Stationery",
+          "Tablets Impressao Imagem",
+          "Technical Books",
+          "Telephony",
+          "Tools Garden",
+          "Toys",
+          "Watches Gifts"
+        ],
+        "dtype": "str"
+      },
+      {
+        "name": "customer_state",
+        "type": "categorical",
+        "categories": [
+          "AC",
+          "AL",
+          "AM",
+          "AP",
+          "BA",
+          "CE",
+          "DF",
+          "ES",
+          "GO",
+          "MA",
+          "MG",
+          "MS",
+          "MT",
+          "PA",
+          "PB",
+          "PE",
+          "PI",
+          "PR",
+          "RJ",
+          "RN",
+          "RO",
+          "RR",
+          "RS",
+          "SC",
+          "SE",
+          "SP",
+          "TO"
+        ],
+        "dtype": "str"
+      },
+      {
+        "name": "payment_type",
+        "type": "categorical",
+        "categories": [
+          "Boleto",
+          "Credit Card",
+          "Debit Card",
+          "Unknown",
+          "Voucher"
+        ],
+        "dtype": "str"
+      }
+    ],
+    "target": "is_delayed",
+    "numeric_features": [
+      "purchase_hour",
+      "purchase_weekday",
+      "purchase_month",
+      "estimated_days",
+      "items_count",
+      "num_sellers",
+      "total_items_price",
+      "total_freight_value",
+      "total_payment_value",
+      "payment_installments_max",
+      "freight_to_price_ratio"
+    ],
+    "categorical_features": [
+      "primary_category",
+      "customer_state",
+      "payment_type"
+    ]
+  },
+  "train_cutoff": "2017-10-01",
+  "n_train": 26414,
+  "n_test": 70056,
+  "target_distribution_train": {
+    "0": 25274,
+    "1": 1140
+  },
+  "target_distribution_test": {
+    "0": 63370,
+    "1": 6686
+  }
+}

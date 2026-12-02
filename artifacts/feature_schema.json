@@ -1,0 +1,203 @@
+{
+  "features": [
+    {
+      "name": "purchase_hour",
+      "type": "numeric",
+      "dtype": "int32"
+    },
+    {
+      "name": "purchase_weekday",
+      "type": "numeric",
+      "dtype": "int32"
+    },
+    {
+      "name": "purchase_month",
+      "type": "numeric",
+      "dtype": "int32"
+    },
+    {
+      "name": "estimated_days",
+      "type": "numeric",
+      "dtype": "float64"
+    },
+    {
+      "name": "items_count",
+      "type": "numeric",
+      "dtype": "int64"
+    },
+    {
+      "name": "num_sellers",
+      "type": "numeric",
+      "dtype": "int64"
+    },
+    {
+      "name": "total_items_price",
+      "type": "numeric",
+      "dtype": "float64"
+    },
+    {
+      "name": "total_freight_value",
+      "type": "numeric",
+      "dtype": "float64"
+    },
+    {
+      "name": "total_payment_value",
+      "type": "numeric",
+      "dtype": "float64"
+    },
+    {
+      "name": "payment_installments_max",
+      "type": "numeric",
+      "dtype": "float64"
+    },
+    {
+      "name": "freight_to_price_ratio",
+      "type": "numeric",
+      "dtype": "float64"
+    },
+    {
+      "name": "primary_category",
+      "type": "categorical",
+      "categories": [
+        "Agro Industria E Comercio",
+        "Alimentos",
+        "Alimentos Bebidas",
+        "Artigos De Festas",
+        "Artigos De Natal",
+        "Arts",
+        "Arts And Crafts",
+        "Audio",
+        "Automotive",
+        "Babies",
+        "Bebidas",
+        "Bed Bath Table",
+        "Beleza Saude",
+        "Books General Interest",
+        "Casa Conforto 2",
+        "Cds Dvds Musicais",
+        "Cine Foto",
+        "Climatizacao",
+        "Computers Accessories",
+        "Consoles Games",
+        "Construcao Ferramentas Construcao",
+        "Construcao Ferramentas Ferramentas",
+        "Construction Tools Garden",
+        "Construction Tools Lighting",
+        "Construction Tools Safety",
+        "Cool Stuff",
+        "Diapers Hygiene",
+        "Dvds Blu Ray",
+        "Electronics",
+        "Eletroportateis",
+        "Fashion Bags Accessories",
+        "Fashion Mens Clothing",
+        "Fashion Roupa Infanto Juvenil",
+        "Fashion Shoes",
+        "Fashion Sport",
+        "Fashion Underwear E Moda Praia",
+        "Fashion Womens Clothing",
+        "Furniture Bedroom",
+        "Furniture Decor",
+        "Furniture Mattress Upholstery",
+        "Home Appliances",
+        "Home Appliances 2",
+        "Home Comfort",
+        "Home Construction",
+        "Home Utilities",
+        "Industria Comercio E Negocios",
+        "Insurance Services",
+        "La Cuisine",
+        "Landline",
+        "Livros Importados",
+        "Malas Acessorios",
+        "Marketplace",
+        "Moveis Cozinha Area De Servico Jantar E Jardim",
+        "Moveis Sala",
+        "Music",
+        "Musical Instruments",
+        "Office Furniture",
+        "Other",
+        "Pc Gamer",
+        "Pcs",
+        "Perfumery",
+        "Pet Shop",
+        "Portable Kitchen Coffee",
+        "Sinalizacao E Seguranca",
+        "Sports Leisure",
+        "Stationery",
+        "Tablets Impressao Imagem",
+        "Technical Books",
+        "Telephony",
+        "Tools Garden",
+        "Toys",
+        "Watches Gifts"
+      ],
+      "dtype": "str"
+    },
+    {
+      "name": "customer_state",
+      "type": "categorical",
+      "categories": [
+        "AC",
+        "AL",
+        "AM",
+        "AP",
+        "BA",
+        "CE",
+        "DF",
+        "ES",
+        "GO",
+        "MA",
+        "MG",
+        "MS",
+        "MT",
+        "PA",
+        "PB",
+        "PE",
+        "PI",
+        "PR",
+        "RJ",
+        "RN",
+        "RO",
+        "RR",
+        "RS",
+        "SC",
+        "SE",
+        "SP",
+        "TO"
+      ],
+      "dtype": "str"
+    },
+    {
+      "name": "payment_type",
+      "type": "categorical",
+      "categories": [
+        "Boleto",
+        "Credit Card",
+        "Debit Card",
+        "Unknown",
+        "Voucher"
+      ],
+      "dtype": "str"
+    }
+  ],
+  "target": "is_delayed",
+  "numeric_features": [
+    "purchase_hour",
+    "purchase_weekday",
+    "purchase_month",
+    "estimated_days",
+    "items_count",
+    "num_sellers",
+    "total_items_price",
+    "total_freight_value",
+    "total_payment_value",
+    "payment_installments_max",
+    "freight_to_price_ratio"
+  ],
+  "categorical_features": [
+    "primary_category",
+    "customer_state",
+    "payment_type"
+  ]
+}

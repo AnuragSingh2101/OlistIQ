@@ -1,0 +1,1152 @@
+[
+  {
+    "chunk_id": "delivery_policymd::Standard_Delivery_SLA::0",
+    "document": "delivery_policy.md",
+    "section": "Standard Delivery SLA",
+    "text": "Standard Delivery SLA\n\nStandard Delivery SLA\nMetropolitan Areas (SP, RJ, MG, RS, PR, SC): 3-7 business days\nState Capitals (Other States): 5-10 business days\nInterior Cities: 7-15 business days\nRemote/Northern Regions (RR, AP, AM, AC, RO): 15-30 business days",
+    "start_char": 186,
+    "end_char": 445,
+    "token_count": 39,
+    "keywords": []
+  },
+  {
+    "chunk_id": "delivery_policymd::Express_Delivery_Options::0",
+    "document": "delivery_policy.md",
+    "section": "Express Delivery Options",
+    "text": "Express Delivery Options\n\nExpress Delivery Options\nExpress (1-3 days): Available for SP, RJ, MG, RS, PR, SC metropolitan areas\nPriority (3-5 days): Available for all state capitals\nStandard (5-15 days): Default for all other regions",
+    "start_char": 452,
+    "end_char": 684,
+    "token_count": 35,
+    "keywords": []
+  },
+  {
+    "chunk_id": "delivery_policymd::Carrier_Handoff_Process::0",
+    "document": "delivery_policy.md",
+    "section": "Carrier Handoff Process",
+    "text": "Carrier Handoff Process\n\nCarrier Handoff Process\nOrder Approved: Seller prepares package within 24 hours\nCarrier Pickup: Carrier collects from seller within 48 hours of approval\nIn Transit: Package moves through carrier network\nLast Mile: Local delivery to customer address\nDelivered: Customer confirms receipt",
+    "start_char": 682,
+    "end_char": 992,
+    "token_count": 43,
+    "keywords": []
+  },
+  {
+    "chunk_id": "delivery_policymd::Delay_Compensation_Policy::0",
+    "document": "delivery_policy.md",
+    "section": "Delay Compensation Policy",
+    "text": "Delay Compensation Policy\n\nDelay Compensation Policy\n1-3 days late: 10% freight refund voucher\n4-7 days late: 25% freight refund + 5% item value voucher\n8+ days late: Full freight refund + 10% item value voucher or free return\nLost packages: Full refund (item + freight) within 5 business days of claim",
+    "start_char": 1008,
+    "end_char": 1310,
+    "token_count": 51,
+    "keywords": []
+  },
+  {
+    "chunk_id": "delivery_policymd::Delivery_Attempts::0",
+    "document": "delivery_policy.md",
+    "section": "Delivery Attempts",
+    "text": "Delivery Attempts\n\nDelivery Attempts\nStandard: 2 delivery attempts over 2 consecutive business days\nAfter 2 failed attempts: Package held at nearest pickup point for 7 days\nUnclaimed after 7 days: Returned to seller (return freight at seller cost)",
+    "start_char": 1313,
+    "end_char": 1560,
+    "token_count": 38,
+    "keywords": []
+  },
+  {
+    "chunk_id": "delivery_policymd::Force_Majeure_Exceptions::0",
+    "document": "delivery_policy.md",
+    "section": "Force Majeure Exceptions",
+    "text": "Force Majeure Exceptions\n\nForce Majeure Exceptions\n\nDelays due to the following are not eligible for compensation:\nNatural disasters (floods, landslides, extreme weather)\nCarrier strikes or labor disputes\nGovernment restrictions or lockdowns\nPandemic-related disruptions\nCustoms inspections for cross-border shipments",
+    "start_char": 1565,
+    "end_char": 1882,
+    "token_count": 38,
+    "keywords": []
+  },
+  {
+    "chunk_id": "delivery_policymd::Tracking_&_Communication::0",
+    "document": "delivery_policy.md",
+    "section": "Tracking & Communication",
+    "text": "Tracking & Communication\n\nTracking & Communication\nTracking number provided within 24 hours of carrier pickup\nAutomated notifications: Pickup → In Transit → Out for Delivery → Delivered\nCustomer can contact support via chat, email, or phone for delivery issues\nSeller dashboard shows real-time delivery status for all orders",
+    "start_char": 1871,
+    "end_char": 2195,
+    "token_count": 48,
+    "keywords": []
+  },
+  {
+    "chunk_id": "delivery_policymd::International_Shipments::0",
+    "document": "delivery_policy.md",
+    "section": "International Shipments",
+    "text": "International Shipments\n\nInternational Shipments\nAdditional 5-10 business days for customs clearance\nDuties and taxes are customer responsibility\nSeller must provide accurate customs documentation\nInternational SLA: 15-30 business days depending on destination",
+    "start_char": 2183,
+    "end_char": 2443,
+    "token_count": 31,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q1:_How_long_does_standard_delivery_take?::0",
+    "document": "logistics_faq.md",
+    "section": "Q1: How long does standard delivery take?",
+    "text": "Q1: How long does standard delivery take?\n\nQ1: How long does standard delivery take?\nA: Delivery times vary by region:\nSoutheast/South capitals (SP, RJ, BH, POA, CUR): 3-7 business days\nOther state capitals: 5-10 business days\nInterior cities: 7-15 business days\nNorth/Northeast remote (RR, AP, AM, AC, RO): 15-30 business days\n\nExpress options (1-5 days) available for metropolitan areas at additional cost.",
+    "start_char": 220,
+    "end_char": 628,
+    "token_count": 62,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q2:_How_is_the_estimated_delivery_date_calculated?::0",
+    "document": "logistics_faq.md",
+    "section": "Q2: How is the estimated delivery date calculated?",
+    "text": "Q2: How is the estimated delivery date calculated?\n\nQ2: How is the estimated delivery date calculated?\nA: The estimated date is based on:\nSeller location → Customer CEP distance tier\nShipping speed selected at checkout (Standard/Express)\nCarrier transit time for that route (historical average + buffer)\nBusiness days only (excludes weekends, national holidays)\nCutoff time: Orders approved before 2pm ship same day; after 2pm ship next business day",
+    "start_char": 619,
+    "end_char": 1068,
+    "token_count": 68,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q3:_Can_I_change_the_delivery_address_after_ordering?::0",
+    "document": "logistics_faq.md",
+    "section": "Q3: Can I change the delivery address after ordering?",
+    "text": "Q3: Can I change the delivery address after ordering?\n\nQ3: Can I change the delivery address after ordering?\nA: \nBefore shipment: Yes, via order details page (if seller hasn't printed label)\nAfter shipment: No, but you can contact carrier for intercept (fees apply, not guaranteed)\nBest practice: Use \"Delivery Instructions\" at checkout for gate codes, building names, etc.",
+    "start_char": 1065,
+    "end_char": 1438,
+    "token_count": 58,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q4:_What_happens_if_no_one_is_home_to_receive_the_package?::0",
+    "document": "logistics_faq.md",
+    "section": "Q4: What happens if no one is home to receive the package?",
+    "text": "Q4: What happens if no one is home to receive the package?\n\nQ4: What happens if no one is home to receive the package?\nA:\nAttempt 1: Carrier leaves notice, tries again next business day\nAttempt 2: Carrier leaves second notice, package held at nearest pickup point\nPickup window: 7 calendar days at carrier facility\nAfter 7 days: Returned to seller (return freight charged to seller)\nAlternative: Pre-authorize \"Leave at door\" or \"Deliver to neighbor\" at checkout\n\n---",
+    "start_char": 1411,
+    "end_char": 1878,
+    "token_count": 78,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q5:_When_will_I_get_a_tracking_number?::0",
+    "document": "logistics_faq.md",
+    "section": "Q5: When will I get a tracking number?",
+    "text": "Q5: When will I get a tracking number?\n\nQ5: When will I get a tracking number?\nA: Tracking is available within 24 hours of carrier pickup from seller. You'll receive:\nEmail notification with tracking link\nSMS (if phone provided)\nIn-app push notification\nAvailable in \"My Orders\" → \"Track Package\"",
+    "start_char": 1889,
+    "end_char": 2185,
+    "token_count": 49,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q6:_My_tracking_hasn't_updated_in_3+_days_Is_my_package_lost?::0",
+    "document": "logistics_faq.md",
+    "section": "Q6: My tracking hasn't updated in 3+ days. Is my package lost?",
+    "text": "Q6: My tracking hasn't updated in 3+ days. Is my package lost?\n\nQ6: My tracking hasn't updated in 3+ days. Is my package lost?\nA: Not necessarily. Common reasons for tracking gaps:\nInter-facility transit: No scans between hubs (normal for 24-48h)\nWeekend/holiday: No movement on non-business days\nRemote regions: Fewer scan points in North/Northeast interior\nCarrier system delay: Batch upload delays\n\nAction: Wait 5 business days from last scan, then contact support. We'll open carrier inquiry.",
+    "start_char": 2167,
+    "end_char": 2663,
+    "token_count": 76,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q7:_Can_I_track_multiple_orders_in_one_place?::0",
+    "document": "logistics_faq.md",
+    "section": "Q7: Can I track multiple orders in one place?",
+    "text": "Q7: Can I track multiple orders in one place?\n\nQ7: Can I track multiple orders in one place?\nA: Yes. My Orders page shows all active shipments with:\nCurrent status (Preparing / In Transit / Out for Delivery / Delivered)\nExpected delivery date\nCarrier name and tracking number\nOne-click tracking link per order\n\n---",
+    "start_char": 2637,
+    "end_char": 2951,
+    "token_count": 54,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q8:_My_order_shows_\"Delivered\"_but_I_didn't_receive_it::0",
+    "document": "logistics_faq.md",
+    "section": "Q8: My order shows \"Delivered\" but I didn't receive it.",
+    "text": "Q8: My order shows \"Delivered\" but I didn't receive it.\n\nQ8: My order shows \"Delivered\" but I didn't receive it.\nA: Follow these steps:\nCheck: Mailbox, lobby, reception, neighbors, secure delivery box\nVerify: Tracking shows delivery timestamp and GPS (if available)\nAsk: Household members, building porter, office reception\nContact: Carrier directly (number on tracking page)\nReport: If still missing after 24h, open \"Item Not Received\" case in order details\n\nResolution: \nCarrier investigation (3-5",
+    "start_char": 2946,
+    "end_char": 3445,
+    "token_count": 73,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q8:_My_order_shows_\"Delivered\"_but_I_didn't_receive_it::1",
+    "document": "logistics_faq.md",
+    "section": "Q8: My order shows \"Delivered\" but I didn't receive it.",
+    "text": "g after 24h, open \"Item Not Received\" case in order details\n\nResolution: \nCarrier investigation (3-5 business days)\nIf confirmed lost: Full refund (item + freight) within 5 days\nIf delivered to wrong address: Carrier retrieves or compensates",
+    "start_char": 3345,
+    "end_char": 3586,
+    "token_count": 37,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q9:_My_package_arrived_damaged_What_do_I_do?::0",
+    "document": "logistics_faq.md",
+    "section": "Q9: My package arrived damaged. What do I do?",
+    "text": "Q9: My package arrived damaged. What do I do?\n\nQ9: My package arrived damaged. What do I do?\nA: Within 48 hours of delivery:\nDon't discard packaging or damaged items\nPhotograph: \nExternal box damage (all sides)\nShipping label visible\nInternal packaging\nDamaged product (multiple angles)\nAny \"Fragile\" or handling labels\nOpen case: \"Damaged Item\" in order details → upload photos\nSeller responds within 48h with: replacement, refund, or return label\n\nRefund tiers:\nCosmetic damage (functional):",
+    "start_char": 3584,
+    "end_char": 4077,
+    "token_count": 75,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q9:_My_package_arrived_damaged_What_do_I_do?::1",
+    "document": "logistics_faq.md",
+    "section": "Q9: My package arrived damaged. What do I do?",
+    "text": "s within 48h with: replacement, refund, or return label\n\nRefund tiers:\nCosmetic damage (functional): 10-30% partial refund, keep item\nFunctional damage: Full refund + return label (seller pays return freight)\nTotal loss: Full refund, no return required (photos sufficient)",
+    "start_char": 3977,
+    "end_char": 4249,
+    "token_count": 39,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q10:_I_received_the_wrong_item___missing_items::0",
+    "document": "logistics_faq.md",
+    "section": "Q10: I received the wrong item / missing items.",
+    "text": "Q10: I received the wrong item / missing items.\n\nQ10: I received the wrong item / missing items.\nA: Within 7 days of delivery:\nPhotograph: Received items + packing slip + shipping label\nOpen case: \"Wrong Item\" or \"Missing Parts\" in order details\nSeller options: Send missing item, full refund, or return + replacement\nNo return needed for missing low-value accessories (< R$ 50)\n\n---",
+    "start_char": 4279,
+    "end_char": 4662,
+    "token_count": 65,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q11:_How_is_freight_calculated?::0",
+    "document": "logistics_faq.md",
+    "section": "Q11: How is freight calculated?",
+    "text": "Q11: How is freight calculated?\n\nQ11: How is freight calculated?\nA: Freight = Base Rate (distance) + Weight Surcharge + Volume Surcharge + Handling Fees\n\nDistance tiers (seller CEP → customer CEP):\nLocal (same metro): R$ 8.00\nRegional (same state): R$ 15.00\nInterstate (neighboring): R$ 25.00\nLong distance: R$ 35.00\nRemote (North/Northeast interior): R$ 55.00\n\nWeight surcharges (per package):\n0-0.5kg: R$ 0 | 0.5-1kg: R$ 3 | 1-3kg: R$ 8 | 3-5kg: R$ 15\n5-10kg: R$ 25 | 10-20kg: R$ 40 | 20-30kg: R$",
+    "start_char": 4675,
+    "end_char": 5173,
+    "token_count": 84,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q11:_How_is_freight_calculated?::1",
+    "document": "logistics_faq.md",
+    "section": "Q11: How is freight calculated?",
+    "text": ".5kg: R$ 0 | 0.5-1kg: R$ 3 | 1-3kg: R$ 8 | 3-5kg: R$ 15\n5-10kg: R$ 25 | 10-20kg: R$ 40 | 20-30kg: R$ 60\n\nVolume surcharge: Applies when (L×W×H)/6000 > actual weight × 1.5",
+    "start_char": 5073,
+    "end_char": 5243,
+    "token_count": 36,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q12:_Why_is_freight_so_high_for_my_region?::0",
+    "document": "logistics_faq.md",
+    "section": "Q12: Why is freight so high for my region?",
+    "text": "Q12: Why is freight so high for my region?\n\nQ12: Why is freight so high for my region?\nA: Higher freight for remote regions reflects:\nLonger distance: More fuel, driver time, vehicle wear\nLower density: Fewer packages per route = higher cost per package\nInfrastructure: Unpaved roads, ferry crossings, limited carrier competition\nRisk: Higher theft/damage rates in certain corridors\n\nMitigation: \nConsolidate orders (same seller → single freight)\nChoose sellers closer to you (filter by state)\nUse",
+    "start_char": 5246,
+    "end_char": 5743,
+    "token_count": 76,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q12:_Why_is_freight_so_high_for_my_region?::1",
+    "document": "logistics_faq.md",
+    "section": "Q12: Why is freight so high for my region?",
+    "text": "Consolidate orders (same seller → single freight)\nChoose sellers closer to you (filter by state)\nUse pickup points (often cheaper than home delivery)",
+    "start_char": 5643,
+    "end_char": 5792,
+    "token_count": 23,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q13:_Can_I_get_free_shipping?::0",
+    "document": "logistics_faq.md",
+    "section": "Q13: Can I get free shipping?",
+    "text": "Q13: Can I get free shipping?\n\nQ13: Can I get free shipping?\nA: Free shipping available when:\nOrder value ≥ R$ 199 (most categories)\nSeller promotion: Individual sellers offer free shipping thresholds\nOlist Prime: Subscription program (R$ 19.90/month = free shipping on eligible items)\nFirst order: New customer welcome offer (check homepage banner)\n\n---",
+    "start_char": 5792,
+    "end_char": 6146,
+    "token_count": 54,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q14:_How_do_I_return_an_item?::0",
+    "document": "logistics_faq.md",
+    "section": "Q14: How do I return an item?",
+    "text": "Q14: How do I return an item?\n\nQ14: How do I return an item?\nA:\nInitiate: \"My Orders\" → Select order → \"Return Item\"\nChoose reason: Determines who pays return freight\nGet label: Instant prepaid label (email + in-app)\nPackage: Original box preferred, any sturdy box accepted\nDrop off: Any partner location (3,000+ points) or schedule pickup (>10kg)\nTrack: Return tracking in order details\n\nReturn window: 30 days from delivery (7 days for perishables, 90 days for electronics defects)",
+    "start_char": 6173,
+    "end_char": 6656,
+    "token_count": 79,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q15:_Who_pays_for_return_shipping?::0",
+    "document": "logistics_faq.md",
+    "section": "Q15: Who pays for return shipping?",
+    "text": "Q15: Who pays for return shipping?\n\nQ15: Who pays for return shipping?\nA:\n| Reason | Return Freight Paid By |\n|--------|------------------------|\n| Defective / Damaged / Wrong Item | Seller (100%) |\n| Not as described | Seller (100%) |\n| Buyer's remorse / Size / Changed mind | Buyer (deducted from refund) |\n| Missing parts (seller error) | Seller |\n| Incompatible (not guaranteed) | Buyer |",
+    "start_char": 6681,
+    "end_char": 7073,
+    "token_count": 70,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q16:_How_long_until_I_get_my_refund_after_return?::0",
+    "document": "logistics_faq.md",
+    "section": "Q16: How long until I get my refund after return?",
+    "text": "Q16: How long until I get my refund after return?\n\nQ16: How long until I get my refund after return?\nA:\nCarrier scans return: Refund initiated same day\nWarehouse receives + inspects: 1-2 business days\nRefund posted: \nPix/Debit: 1-2 business days\nCredit Card: 3-10 business days (bank dependent)\nBoleto: 3-5 business days (to your bank account)\nWallet: Instant\n\nStore credit option: +10% bonus, instant, never expires\n\n---",
+    "start_char": 7067,
+    "end_char": 7488,
+    "token_count": 67,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q17:_How_do_I_improve_my_delivery_speed?::0",
+    "document": "logistics_faq.md",
+    "section": "Q17: How do I improve my delivery speed?",
+    "text": "Q17: How do I improve my delivery speed?\n\nQ17: How do I improve my delivery speed?\nA:\nSame-day shipping: Process orders before 2pm cutoff\nLocal inventory: Use Olist fulfillment centers (SP, RJ, MG, RS)\nCarrier pickup: Schedule daily pickup (not drop-off)\nPackaging ready: Pre-box top SKUs\nAuto-label: API integration for instant label generation\nMonitor: Daily OTS dashboard, address bottlenecks weekly",
+    "start_char": 7522,
+    "end_char": 7924,
+    "token_count": 60,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q18:_What_if_I_can't_ship_an_order_(out_of_stock)?::0",
+    "document": "logistics_faq.md",
+    "section": "Q18: What if I can't ship an order (out of stock)?",
+    "text": "Q18: What if I can't ship an order (out of stock)?\n\nQ18: What if I can't ship an order (out of stock)?\nA:\nCancel immediately: Don't wait for buyer to ask\nReason: \"Out of stock\" (auto-notifies buyer, no defect penalty if <2% CR)\nRestock: Update inventory, relist when available\nCommunicate: Proactive message to buyer with restock estimate\nPrevention: Enable low-stock alerts (5 units), use forecasting tool",
+    "start_char": 7934,
+    "end_char": 8340,
+    "token_count": 66,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q19:_How_do_I_handle_a_carrier_damage_claim?::0",
+    "document": "logistics_faq.md",
+    "section": "Q19: How do I handle a carrier damage claim?",
+    "text": "Q19: How do I handle a carrier damage claim?\n\nQ19: How do I handle a carrier damage claim?\nA:\nBuyer reports: You get notification with photos\nAssess: Is it carrier damage (crushed box) or packaging issue?\nIf carrier damage: \nAccept return, issue full refund\nFile carrier claim within 7 days (Olist helps)\nCarrier pays: item value + freight (if insured)\nIf packaging issue: Improve packaging, accept return",
+    "start_char": 8333,
+    "end_char": 8738,
+    "token_count": 67,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q20:_Can_I_use_my_own_carrier_contract?::0",
+    "document": "logistics_faq.md",
+    "section": "Q20: Can I use my own carrier contract?",
+    "text": "Q20: Can I use my own carrier contract?\n\nQ20: Can I use my own carrier contract?\nA: Yes, with conditions:\nEligibility: Gold+ sellers, 100+ orders/month\nIntegration: API-compatible carrier (tracking, labels, pickup)\nSLA: Must meet or exceed Olist standard OTS (95%)\nCost: You pay carrier directly, Olist doesn't collect freight\nApproval: 2-week pilot, then full integration\nFallback: Olist carriers available if yours fails\n\n---",
+    "start_char": 8745,
+    "end_char": 9172,
+    "token_count": 63,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q21:_What_happens_during_carrier_strikes?::0",
+    "document": "logistics_faq.md",
+    "section": "Q21: What happens during carrier strikes?",
+    "text": "Q21: What happens during carrier strikes?\n\nQ21: What happens during carrier strikes?\nA:\nForce majeure: SLA paused during strike\nCommunication: Olist notifies all affected buyers/sellers\nAlternatives: Reroute to non-striking carriers where possible\nCompensation: No penalty for delays during strike\nResolution: Extended delivery window, priority post-strike",
+    "start_char": 9204,
+    "end_char": 9560,
+    "token_count": 45,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q22:_How_are_holidays_handled?::0",
+    "document": "logistics_faq.md",
+    "section": "Q22: How are holidays handled?",
+    "text": "Q22: How are holidays handled?\n\nQ22: How are holidays handled?\nA:\nNational holidays: Not counted as business days\nState/municipal holidays: Counted for local deliveries only\nBlack Friday/Christmas: \nExtended cutoffs (Dec 20 for Christmas delivery)\nExtra carrier capacity\nRelaxed OTS targets (92% vs 95%)",
+    "start_char": 9557,
+    "end_char": 9860,
+    "token_count": 43,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q23:_What_if_my_package_goes_through_customs_(international)?::0",
+    "document": "logistics_faq.md",
+    "section": "Q23: What if my package goes through customs (international)?",
+    "text": "Q23: What if my package goes through customs (international)?\n\nQ23: What if my package goes through customs (international)?\nA:\nAdditional 5-10 days for clearance\nDuties/taxes: Buyer responsibility (paid to carrier on delivery)\nDocumentation: Seller must provide commercial invoice, HS codes\nDelays: Not seller's fault if documentation correct\nReturns: International returns = buyer pays both ways freight",
+    "start_char": 9868,
+    "end_char": 10273,
+    "token_count": 56,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q24:_Can_I_schedule_a_specific_delivery_time?::0",
+    "document": "logistics_faq.md",
+    "section": "Q24: Can I schedule a specific delivery time?",
+    "text": "Q24: Can I schedule a specific delivery time?\n\nQ24: Can I schedule a specific delivery time?\nA: Limited availability:\nExpress + Time Slot: 2-hour window (metro areas only, +R$ 15)\nSaturday delivery: +R$ 10 (where carrier offers)\nEvening delivery: 6-10pm (São Paulo only, +R$ 20)\nStandard: No time scheduling (8am-6pm carrier window)",
+    "start_char": 10250,
+    "end_char": 10582,
+    "token_count": 52,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Q25:_How_do_I_contact_logistics_support?::0",
+    "document": "logistics_faq.md",
+    "section": "Q25: How do I contact logistics support?",
+    "text": "Q25: How do I contact logistics support?\n\nQ25: How do I contact logistics support?\nA:\nBuyers: In-app chat (8am-10pm), email support@olistiq.example.com\nSellers: Seller portal → Logistics tab → \"Contact Support\"\nUrgent: Phone 0800-XXX-XXXX (8am-6pm weekdays)\nCarrier issues: Direct carrier contacts in tracking page\n\n---",
+    "start_char": 10573,
+    "end_char": 10892,
+    "token_count": 44,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Quick_Reference:_Delivery_Time_by_State_(Standard)::0",
+    "document": "logistics_faq.md",
+    "section": "Quick Reference: Delivery Time by State (Standard)",
+    "text": "Quick Reference: Delivery Time by State (Standard)\n\nQuick Reference: Delivery Time by State (Standard)\n\n| State | Capital | Estimated Days | Delay Risk |\n|-------|---------|----------------|------------|\n| SP | São Paulo | 2-4 | Low |\n| RJ | Rio de Janeiro | 3-5 | Low |\n| MG | Belo Horizonte | 3-6 | Low |\n| RS | Porto Alegre | 4-7 | Low |\n| PR | Curitiba | 3-6 | Low |\n| SC | Florianópolis | 4-7 | Low |\n| BA | Salvador | 5-9 | Medium |\n| GO | Goiânia | 5-9 | Medium |\n| PE | Recife | 6-10 |",
+    "start_char": 10884,
+    "end_char": 11377,
+    "token_count": 110,
+    "keywords": []
+  },
+  {
+    "chunk_id": "logistics_faqmd::Quick_Reference:_Delivery_Time_by_State_(Standard)::1",
+    "document": "logistics_faq.md",
+    "section": "Quick Reference: Delivery Time by State (Standard)",
+    "text": "4-7 | Low |\n| BA | Salvador | 5-9 | Medium |\n| GO | Goiânia | 5-9 | Medium |\n| PE | Recife | 6-10 | Medium |\n| CE | Fortaleza | 6-10 | Medium |\n| PA | Belém | 8-14 | High |\n| AM | Manaus | 12-20 | High |\n| RR | Boa Vista | 15-25 | Very High |\n| AP | Macapá | 15-25 | Very High |\n| AC | Rio Branco | 18-30 | Very High |\n| RO | Porto Velho | 15-25 | Very High |\n\nNote: Interior cities add 3-7 days. Express reduces by 40-60%.",
+    "start_char": 11277,
+    "end_char": 11701,
+    "token_count": 111,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Full_Refund_Eligible::0",
+    "document": "refund_policy.md",
+    "section": "Full Refund Eligible",
+    "text": "Full Refund Eligible\n\nFull Refund Eligible\nItem not received: 30 days after estimated delivery date\nItem significantly not as described: Wrong item, wrong specs, missing components\nDefective/Damaged on arrival: Reported within 48 hours with photos\nMissing parts/accessories: Reported within 7 days\nCounterfeit item: Verified by brand owner or Olist authenticity team",
+    "start_char": 207,
+    "end_char": 573,
+    "token_count": 51,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Partial_Refund_Eligible::0",
+    "document": "refund_policy.md",
+    "section": "Partial Refund Eligible",
+    "text": "Partial Refund Eligible\n\nPartial Refund Eligible\nMinor cosmetic damage: 10-30% of item value (buyer keeps item)\nLate delivery (1-3 days): 10% of freight value as voucher\nLate delivery (4-7 days): 25% freight + 5% item value as voucher\nLate delivery (8+ days): Full freight refund + 10% item value or free return\nMissing non-essential accessories: 5-15% of item value",
+    "start_char": 587,
+    "end_char": 953,
+    "token_count": 59,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Not_Eligible_for_Refund::0",
+    "document": "refund_policy.md",
+    "section": "Not Eligible for Refund",
+    "text": "Not Eligible for Refund\n\nNot Eligible for Refund\nBuyer's remorse: Changed mind, found cheaper elsewhere\nSize/color preference: Unless seller misrepresented\nNormal wear and tear: After 30 days of use\nDamage caused by buyer: Misuse, accident, unauthorized repair\nIncompatible with buyer's setup: Unless compatibility was guaranteed\nDigital goods: Once downloaded/accessed (software, gift cards, subscriptions)\nPersonalized/custom items: Unless defective",
+    "start_char": 964,
+    "end_char": 1415,
+    "token_count": 57,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Customer-Initiated_Refund_Request::0",
+    "document": "refund_policy.md",
+    "section": "Customer-Initiated Refund Request",
+    "text": "Customer-Initiated Refund Request\n\nCustomer-Initiated Refund Request\nSubmit request: Via order details page → \"Request Refund\"\nSelect reason: From predefined categories\nProvide evidence: Photos, videos, description (required for damage/defect)\nSeller notification: Seller has 48 hours to respond\nSeller response options:\nAccept: Full/partial refund, return label provided\nPropose alternative: Replacement, partial refund without return, store credit\nDispute: Provide evidence why refund not",
+    "start_char": 1457,
+    "end_char": 1947,
+    "token_count": 60,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Customer-Initiated_Refund_Request::1",
+    "document": "refund_policy.md",
+    "section": "Customer-Initiated Refund Request",
+    "text": "e: Replacement, partial refund without return, store credit\nDispute: Provide evidence why refund not warranted\nOlist mediation (if disputed): \nBoth parties submit evidence\nOlist decides within 5 business days\nDecision is final",
+    "start_char": 1847,
+    "end_char": 2073,
+    "token_count": 32,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Seller-Initiated_Refund::0",
+    "document": "refund_policy.md",
+    "section": "Seller-Initiated Refund",
+    "text": "Seller-Initiated Refund\n\nSeller-Initiated Refund\nSeller can issue proactive refund at any time\nCommon for: Shipping delays, quality issues discovered post-shipment\nNo customer action required\nNotification sent automatically",
+    "start_char": 2128,
+    "end_char": 2351,
+    "token_count": 27,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Refund_Timelines::0",
+    "document": "refund_policy.md",
+    "section": "Refund Timelines",
+    "text": "Refund Timelines\n\nRefund Timelines\n\n| Scenario | Refund Initiated | Funds Available to Customer |\n|----------|------------------|----------------------------|\n| Seller accepts immediately | Same day | 3-5 business days (card) / 1-2 days (Pix) |\n| Olist mediation decides | Decision day | 3-5 business days |\n| Return required | Upon carrier scan | 3-5 business days after warehouse receives |\n| Cancelled before shipment | Immediate | 1-2 business days |",
+    "start_char": 2340,
+    "end_char": 2794,
+    "token_count": 71,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Original_Payment_Method_(Default)::0",
+    "document": "refund_policy.md",
+    "section": "Original Payment Method (Default)",
+    "text": "Original Payment Method (Default)\n\nOriginal Payment Method (Default)\nCredit Card: 3-10 business days (bank dependent)\nDebit Card / Pix: 1-2 business days\nBoleto: 3-5 business days (bank transfer to customer account)\nWallet Balance: Instant (Olist Pay balance)",
+    "start_char": 2800,
+    "end_char": 3059,
+    "token_count": 37,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Store_Credit_(Optional)::0",
+    "document": "refund_policy.md",
+    "section": "Store Credit (Optional)",
+    "text": "Store Credit (Optional)\n\nStore Credit (Optional)\nOlist Credits: Never expire, usable on any purchase\nBonus: +10% value when choosing store credit over original method\nRestriction: Cannot be withdrawn as cash",
+    "start_char": 3054,
+    "end_char": 3261,
+    "token_count": 30,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Partial_Refund_Without_Return::0",
+    "document": "refund_policy.md",
+    "section": "Partial Refund Without Return",
+    "text": "Partial Refund Without Return\n\nPartial Refund Without Return\nFor minor issues where return not economical\nSeller proposes amount, customer accepts/declines\nIf accepted: Instant credit to original method or wallet",
+    "start_char": 3260,
+    "end_char": 3472,
+    "token_count": 29,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Return_Label::0",
+    "document": "refund_policy.md",
+    "section": "Return Label",
+    "text": "Return Label\n\nReturn Label\nProvided by: Olist (prepaid, tracked)\nValidity: 14 days from issuance\nDrop-off: Any carrier partner location (3,000+ points)\nPickup: Available for items >10kg or fragile (schedule within 3 days)",
+    "start_char": 3474,
+    "end_char": 3695,
+    "token_count": 32,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Return_Condition_Requirements::0",
+    "document": "refund_policy.md",
+    "section": "Return Condition Requirements",
+    "text": "Return Condition Requirements\n\nReturn Condition Requirements\nOriginal packaging: Preferred but not mandatory if adequate protection\nAll accessories: Manuals, cables, remotes, parts\nTags/labels: Original tags attached (clothing, accessories)\nSeals intact: Factory seals unbroken (electronics, cosmetics)",
+    "start_char": 3711,
+    "end_char": 4013,
+    "token_count": 34,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Return_Inspection::0",
+    "document": "refund_policy.md",
+    "section": "Return Inspection",
+    "text": "Return Inspection\n\nReturn Inspection\nWarehouse receives: Scan and photo documentation\nCondition check: Match customer description, check for damage\nVerification: Serial numbers, model numbers, authenticity\nOutcome: \nPass: Refund processed immediately\nFail (buyer damage): Refund denied, item returned to buyer (buyer pays return freight)\nFail (different item): Refund denied, fraud investigation initiated",
+    "start_char": 4012,
+    "end_char": 4417,
+    "token_count": 50,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Electronics::0",
+    "document": "refund_policy.md",
+    "section": "Electronics",
+    "text": "Electronics\n\nElectronics\n30-day defect window: Extended from standard 7 days\nSoftware issues: Not eligible unless hardware defect proven\nOpened software licenses: Non-refundable (Windows, Office, games)\nAccessories required: Charger, cable, box for full refund",
+    "start_char": 4482,
+    "end_char": 4742,
+    "token_count": 33,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Fashion_&_Apparel::0",
+    "document": "refund_policy.md",
+    "section": "Fashion & Apparel",
+    "text": "Fashion & Apparel\n\nFashion & Apparel\nTry-on allowed: But tags must remain attached\nHygiene items: Underwear, swimwear - tags must be intact, hygiene strip unbroken\nAlterations: No refund if tailored/hemmed",
+    "start_char": 4759,
+    "end_char": 4964,
+    "token_count": 30,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Cosmetics_&_Personal_Care::0",
+    "document": "refund_policy.md",
+    "section": "Cosmetics & Personal Care",
+    "text": "Cosmetics & Personal Care\n\nCosmetics & Personal Care\nOpened/used: Not eligible (hygiene)\nSeal broken: Considered used\nAllergic reaction: Partial refund (50%) with dermatologist note",
+    "start_char": 4969,
+    "end_char": 5150,
+    "token_count": 24,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Home_Appliances::0",
+    "document": "refund_policy.md",
+    "section": "Home Appliances",
+    "text": "Home Appliances\n\nHome Appliances\nInstallation issues: Not eligible unless installation was included\nVoltage mismatch: Eligible if seller didn't specify voltage\nMissing manual: 5% deduction",
+    "start_char": 5147,
+    "end_char": 5335,
+    "token_count": 24,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Escalation_Path::0",
+    "document": "refund_policy.md",
+    "section": "Escalation Path",
+    "text": "Escalation Path\n\nEscalation Path\nDirect negotiation (48 hours)\nOlist mediation (5 business days)\nBinding arbitration (for claims > R$ 5,000)\nSmall claims court (customer right, Olist not party)",
+    "start_char": 5365,
+    "end_char": 5558,
+    "token_count": 28,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Evidence_Standards::0",
+    "document": "refund_policy.md",
+    "section": "Evidence Standards",
+    "text": "Evidence Standards\n\nEvidence Standards\nPhotos: Clear, well-lit, multiple angles, include shipping label\nVideos: For functional defects (item not working)\nDocuments: Invoices, certificates, expert reports\nCommunication: Screenshots of seller messages",
+    "start_char": 5575,
+    "end_char": 5824,
+    "token_count": 29,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Fraud_Prevention::0",
+    "document": "refund_policy.md",
+    "section": "Fraud Prevention",
+    "text": "Fraud Prevention\n\nFraud Prevention\nSerial number tracking: High-value electronics\nReturn pattern analysis: Automated flags for abuse\nAccount restrictions: Repeat offenders lose refund privileges\nLegal action: For organized fraud rings",
+    "start_char": 5834,
+    "end_char": 6068,
+    "token_count": 29,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Seller_Refund_Guarantee::0",
+    "document": "refund_policy.md",
+    "section": "Seller Refund Guarantee",
+    "text": "Seller Refund Guarantee\n\nSeller Refund Guarantee\nOlist covers refund when:\nLost in transit: Carrier confirms loss\nStolen from carrier facility: Police report + carrier confirmation\nBuyer fraud proven: Olist investigation confirms\nForce majeure: Natural disaster destroys inventory in transit",
+    "start_char": 6102,
+    "end_char": 6393,
+    "token_count": 39,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Seller_Responsibilities::0",
+    "document": "refund_policy.md",
+    "section": "Seller Responsibilities",
+    "text": "Seller Responsibilities\n\nSeller Responsibilities\nAccurate descriptions: Specs, dimensions, compatibility, condition\nAuthentic products: Zero tolerance for counterfeits\nTimely shipping: Within 24 hours of approval (48h for made-to-order)\nProper packaging: Per shipping guidelines\nResponsive communication: Reply to refund requests within 24 hours",
+    "start_char": 6398,
+    "end_char": 6743,
+    "token_count": 40,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Refund_Support_Channels::0",
+    "document": "refund_policy.md",
+    "section": "Refund Support Channels",
+    "text": "Refund Support Channels\n\nRefund Support Channels\nIn-app chat: 8am-10pm BRT, 7 days/week\nEmail: refunds@olistiq.example.com (24h response)\nPhone: 0800-XXX-XXXX (8am-6pm BRT, weekdays)\nSeller portal: Dedicated refund management dashboard",
+    "start_char": 6776,
+    "end_char": 7011,
+    "token_count": 27,
+    "keywords": []
+  },
+  {
+    "chunk_id": "refund_policymd::Documentation::0",
+    "document": "refund_policy.md",
+    "section": "Documentation",
+    "text": "Documentation\n\nDocumentation\nRefund Reason Codes: 25 standardized codes for analytics\nAutomated Reports: Weekly refund rate by category, seller, region\nAPI Access: For enterprise sellers to integrate refund data",
+    "start_char": 7016,
+    "end_char": 7227,
+    "token_count": 28,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Core_Metrics_(Weighted_Score)::0",
+    "document": "seller_performance.md",
+    "section": "Core Metrics (Weighted Score)",
+    "text": "Core Metrics (Weighted Score)\n\nCore Metrics (Weighted Score)\n| Metric | Weight | Target | Measurement Period |\n|--------|--------|--------|-------------------|\n| On-Time Shipping Rate | 30% | ≥ 95% | Rolling 30 days |\n| Order Defect Rate | 25% | ≤ 1% | Rolling 60 days |\n| Customer Response Time | 20% | ≤ 12 hours | Rolling 30 days |\n| Cancellation Rate | 15% | ≤ 2% | Rolling 30 days |\n| Return Dissatisfaction Rate | 10% | ≤ 5% | Rolling 90 days |",
+    "start_char": 232,
+    "end_char": 682,
+    "token_count": 89,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Metric_Definitions::0",
+    "document": "seller_performance.md",
+    "section": "Metric Definitions",
+    "text": "Metric Definitions\n\nMetric Definitions\n\nOn-Time Shipping Rate (OTS)\n`\nOTS = (Orders shipped by promised date) / (Total orders) × 100\n`\nPromised date: order_approved_at + 1 business day (standard) / same day (express)\nExcluded: Orders cancelled by buyer, force majeure, carrier delays beyond seller control\nPenalty: < 95% → warning; < 90% → suspension risk\n\nOrder Defect Rate (ODR)\n`\nODR = (Defective orders) / (Total orders) × 100\n`\nDefective order = Any order with:\nNegative review (1-2 stars)",
+    "start_char": 677,
+    "end_char": 1171,
+    "token_count": 81,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Metric_Definitions::1",
+    "document": "seller_performance.md",
+    "section": "Metric Definitions",
+    "text": "ctive orders) / (Total orders) × 100\n`\nDefective order = Any order with:\nNegative review (1-2 stars) citing product/seller issue\nA-to-Z claim granted to buyer\nChargeback received\nReturn due to \"not as described\" or \"defective\"\nCancellation by seller (out of stock)\n\nCustomer Response Time (CRT)\n`\nCRT = Median time from buyer message to seller response\n`\nBusiness hours only: 9am-6pm BRT, weekdays\nAuto-responses don't count: Must be human response\nWeekend messages: Timer starts Monday",
+    "start_char": 1071,
+    "end_char": 1557,
+    "token_count": 76,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Metric_Definitions::2",
+    "document": "seller_performance.md",
+    "section": "Metric Definitions",
+    "text": "T, weekdays\nAuto-responses don't count: Must be human response\nWeekend messages: Timer starts Monday 9am\n\nCancellation Rate (CR)\n`\nCR = (Seller-cancelled orders) / (Total orders) × 100\n`\nExcluded: Buyer-requested cancellations, fraud cancellations\nCommon reasons: Out of stock, pricing error, can't fulfill customization\n\nReturn Dissatisfaction Rate (RDR)\n`\nRDR = (Returns with negative feedback) / (Total returns) × 100\n`\nNegative feedback: Return reason \"poor quality\", \"not as described\",",
+    "start_char": 1457,
+    "end_char": 1948,
+    "token_count": 70,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Metric_Definitions::3",
+    "document": "seller_performance.md",
+    "section": "Metric Definitions",
+    "text": "back) / (Total returns) × 100\n`\nNegative feedback: Return reason \"poor quality\", \"not as described\", \"defective\"\nExcluded: Buyer's remorse, size/fit, changed mind",
+    "start_char": 1848,
+    "end_char": 2010,
+    "token_count": 23,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::🥇_Platinum_(Top_5%)::0",
+    "document": "seller_performance.md",
+    "section": "🥇 Platinum (Top 5%)",
+    "text": "🥇 Platinum (Top 5%)\n\n🥇 Platinum (Top 5%)\nScore: ≥ 98/100\nBenefits:\nFeatured in \"Top Sellers\" carousel\nPriority buyer support routing\n0.5% lower platform fee\nEarly access to new features\nDedicated account manager\nExpress payout (daily vs weekly)",
+    "start_char": 2139,
+    "end_char": 2383,
+    "token_count": 38,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::🥈_Gold_(Top_15%)::0",
+    "document": "seller_performance.md",
+    "section": "🥈 Gold (Top 15%)",
+    "text": "🥈 Gold (Top 15%)\n\n🥈 Gold (Top 15%)\nScore: 90-97\nBenefits:\n\"Trusted Seller\" badge\nReduced platform fee (0.25% off)\nPriority listing in search\nWeekly payout option",
+    "start_char": 2404,
+    "end_char": 2565,
+    "token_count": 26,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::🥉_Silver_(Top_40%)::0",
+    "document": "seller_performance.md",
+    "section": "🥉 Silver (Top 40%)",
+    "text": "🥉 Silver (Top 40%)\n\n🥉 Silver (Top 40%)\nScore: 75-89\nBenefits:\nStandard platform fee\nStandard payout (weekly)\nAccess to seller tools",
+    "start_char": 2581,
+    "end_char": 2712,
+    "token_count": 21,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::⚪_Bronze_(Meeting_Minimums)::0",
+    "document": "seller_performance.md",
+    "section": "⚪ Bronze (Meeting Minimums)",
+    "text": "⚪ Bronze (Meeting Minimums)\n\n⚪ Bronze (Meeting Minimums)\nScore: 60-74\nStatus: Active but monitored\nRequirements: Monthly performance review",
+    "start_char": 2722,
+    "end_char": 2861,
+    "token_count": 18,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::🔴_At_Risk_(Below_Minimums)::0",
+    "document": "seller_performance.md",
+    "section": "🔴 At Risk (Below Minimums)",
+    "text": "🔴 At Risk (Below Minimums)\n\n🔴 At Risk (Below Minimums)\nScore: < 60\nConsequences:\nSearch ranking penalty\nListing quality review required\nWeekly check-ins with support\n30-day improvement plan",
+    "start_char": 2856,
+    "end_char": 3045,
+    "token_count": 28,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::⚫_Suspended::0",
+    "document": "seller_performance.md",
+    "section": "⚫ Suspended",
+    "text": "⚫ Suspended\n\n⚫ Suspended\nTrigger: Score < 40 for 14 consecutive days OR critical violation\nReinstatement: Root cause analysis + corrective action plan + 30-day probation",
+    "start_char": 3051,
+    "end_char": 3220,
+    "token_count": 26,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Seller_Coaching_(Bronze_→_Silver)::0",
+    "document": "seller_performance.md",
+    "section": "Seller Coaching (Bronze → Silver)",
+    "text": "Seller Coaching (Bronze → Silver)\n\nSeller Coaching (Bronze → Silver)\nDuration: 60 days\nComponents:\nDedicated performance specialist\nWeekly metric review calls\nCustomized action plan\nAccess to \"Seller Academy\" courses\nPeer mentor (Gold/Platinum seller)",
+    "start_char": 3250,
+    "end_char": 3501,
+    "token_count": 33,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Fast_Track_(Silver_→_Gold)::0",
+    "document": "seller_performance.md",
+    "section": "Fast Track (Silver → Gold)",
+    "text": "Fast Track (Silver → Gold)\n\nFast Track (Silver → Gold)\nDuration: 90 days\nRequirements:\nOTS ≥ 97% for 60 days\nODR ≤ 0.5% for 60 days\nCRT ≤ 6 hours for 30 days\nReward: Gold benefits immediately upon qualification",
+    "start_char": 3504,
+    "end_char": 3714,
+    "token_count": 39,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Elite_Path_(Gold_→_Platinum)::0",
+    "document": "seller_performance.md",
+    "section": "Elite Path (Gold → Platinum)",
+    "text": "Elite Path (Gold → Platinum)\n\nElite Path (Gold → Platinum)\nBy invitation only\nRequirements:\nConsistent Gold for 6+ months\nRevenue > R$ 100K/month\nInnovation adoption (new features, programs)\nCommunity contribution (forums, webinars, beta testing)",
+    "start_char": 3722,
+    "end_char": 3968,
+    "token_count": 34,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Critical_Violations_(Immediate_Action)::0",
+    "document": "seller_performance.md",
+    "section": "Critical Violations (Immediate Action)",
+    "text": "Critical Violations (Immediate Action)\n\nCritical Violations (Immediate Action)\n\n| Violation | First Offense | Repeat Offense |\n|-----------|---------------|----------------|\n| Counterfeit sales | Permanent suspension | N/A |\n| Selling prohibited items | 30-day suspension | Permanent |\n| Fake tracking numbers | 14-day suspension | 60-day suspension |\n| Review manipulation | 30-day suspension | Permanent |\n| Buyer data misuse | Permanent suspension | N/A |\n| Price gouging (emergencies) | 14-day",
+    "start_char": 3972,
+    "end_char": 4469,
+    "token_count": 73,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Critical_Violations_(Immediate_Action)::1",
+    "document": "seller_performance.md",
+    "section": "Critical Violations (Immediate Action)",
+    "text": "ermanent |\n| Buyer data misuse | Permanent suspension | N/A |\n| Price gouging (emergencies) | 14-day suspension | 60-day suspension |\n| Shipping empty boxes | 30-day suspension | Permanent |",
+    "start_char": 4369,
+    "end_char": 4559,
+    "token_count": 33,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Performance-Based_Suspension_Appeal::0",
+    "document": "seller_performance.md",
+    "section": "Performance-Based Suspension Appeal",
+    "text": "Performance-Based Suspension Appeal\n\nPerformance-Based Suspension Appeal\nSubmit appeal: Within 7 days of notification\nRoot cause analysis: Required (template provided)\nCorrective action plan: Specific, measurable, time-bound\nReview: By Seller Performance Team (3-5 business days)\nOutcome: \nApproved: Reinstatement with 30-day probation\nDenied: Final decision, can reapply after 90 days",
+    "start_char": 4544,
+    "end_char": 4929,
+    "token_count": 47,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Critical_Violation_Appeal::0",
+    "document": "seller_performance.md",
+    "section": "Critical Violation Appeal",
+    "text": "Critical Violation Appeal\n\nCritical Violation Appeal\nOnly for: Mistaken identity, factual error in evidence\nNot for: \"Didn't know policy,\" \"First time,\" \"Small quantity\"\nTimeline: 48 hours to submit\nReview: By Trust & Safety Committee (5 business days)",
+    "start_char": 4951,
+    "end_char": 5203,
+    "token_count": 37,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Seller_Dashboard::0",
+    "document": "seller_performance.md",
+    "section": "Seller Dashboard",
+    "text": "Seller Dashboard\n\nSeller Dashboard\nReal-time metrics: Updated hourly\nTrend charts: 7/30/90 day views\nBenchmarking: vs. category average, vs. top 10%\nAlerts: Email + in-app when metric crosses threshold",
+    "start_char": 5233,
+    "end_char": 5434,
+    "token_count": 28,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Weekly_Performance_Digest::0",
+    "document": "seller_performance.md",
+    "section": "Weekly Performance Digest",
+    "text": "Weekly Performance Digest\n\nWeekly Performance Digest\nSent: Every Monday 9am BRT\nContains:\nCurrent tier and score\nMetric changes vs. prior week\nTop 3 improvement opportunities\nUpcoming policy changes\nSuccess stories from tier",
+    "start_char": 5446,
+    "end_char": 5670,
+    "token_count": 32,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Monthly_Business_Review_(Gold+)::0",
+    "document": "seller_performance.md",
+    "section": "Monthly Business Review (Gold+)",
+    "text": "Monthly Business Review (Gold+)\n\nMonthly Business Review (Gold+)\nWith: Account manager\nCovers:\nDeep dive on each metric\nCompetitive analysis\nGrowth opportunities\nProgram enrollment recommendations",
+    "start_char": 5681,
+    "end_char": 5877,
+    "token_count": 24,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Black_Friday___Holiday_Season_(Nov_1_-_Jan_15)::0",
+    "document": "seller_performance.md",
+    "section": "Black Friday / Holiday Season (Nov 1 - Jan 15)",
+    "text": "Black Friday / Holiday Season (Nov 1 - Jan 15)\n\nBlack Friday / Holiday Season (Nov 1 - Jan 15)\nOTS target: 92% (vs 95%) - acknowledges volume surge\nCRT target: 24 hours (vs 12) - acknowledges inquiry volume\nCR allowance: 3% (vs 2%) - acknowledges stock volatility\nSuspension pause: No new suspensions Dec 15 - Jan 15 (warnings still issued)",
+    "start_char": 5903,
+    "end_char": 6243,
+    "token_count": 61,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Peak_Sale_Events::0",
+    "document": "seller_performance.md",
+    "section": "Peak Sale Events",
+    "text": "Peak Sale Events\n\nPeak Sale Events\nPre-event: Seller readiness checklist (2 weeks prior)\nDuring: Real-time monitoring, dedicated support line\nPost-event: Extended return window (45 days), relaxed metrics for 14 days",
+    "start_char": 6225,
+    "end_char": 6440,
+    "token_count": 30,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Category-Specific_Standards::0",
+    "document": "seller_performance.md",
+    "section": "Category-Specific Standards",
+    "text": "Category-Specific Standards\n\nCategory-Specific Standards\n\n| Category | OTS Target | ODR Target | Special Requirements |\n|----------|------------|------------|---------------------|\n| Electronics | 97% | 0.5% | Serial tracking, 1-year warranty |\n| Fashion | 95% | 1% | Size charts required, free return label |\n| Home & Kitchen | 95% | 1% | Assembly videos for complex items |\n| Beauty & Health | 96% | 0.8% | ANVISA compliance, batch tracking |\n| Sports & Outdoors | 95% | 1% | Safety certifications",
+    "start_char": 6446,
+    "end_char": 6945,
+    "token_count": 83,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Category-Specific_Standards::1",
+    "document": "seller_performance.md",
+    "section": "Category-Specific Standards",
+    "text": "| 0.8% | ANVISA compliance, batch tracking |\n| Sports & Outdoors | 95% | 1% | Safety certifications for equipment |\n| Books & Media | 97% | 0.3% | ISBN verification, condition grading |",
+    "start_char": 6845,
+    "end_char": 7031,
+    "token_count": 36,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Auto-Shipping::0",
+    "document": "seller_performance.md",
+    "section": "Auto-Shipping",
+    "text": "Auto-Shipping\n\nAuto-Shipping\nEligibility: OTS ≥ 98% for 90 days, API integration\nBenefit: Automatic label generation, carrier assignment\nRequirement: Real-time inventory sync",
+    "start_char": 7035,
+    "end_char": 7209,
+    "token_count": 21,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Smart_Pricing::0",
+    "document": "seller_performance.md",
+    "section": "Smart Pricing",
+    "text": "Smart Pricing\n\nSmart Pricing\nEligibility: Gold+, 100+ active SKUs\nFeature: AI-suggested prices based on competition, demand\nControl: Seller sets floor/ceiling, approves changes",
+    "start_char": 7218,
+    "end_char": 7394,
+    "token_count": 22,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Inventory_Forecasting::0",
+    "document": "seller_performance.md",
+    "section": "Inventory Forecasting",
+    "text": "Inventory Forecasting\n\nInventory Forecasting\nData: Sales velocity, seasonality, promotions, lead times\nAlerts: Stock-out risk (7 days), overstock (>90 days supply)\nIntegration: Auto-PO to suppliers (beta)",
+    "start_char": 7403,
+    "end_char": 7607,
+    "token_count": 25,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Brazilian_Consumer_Code_(CDC)_Alignment::0",
+    "document": "seller_performance.md",
+    "section": "Brazilian Consumer Code (CDC) Alignment",
+    "text": "Brazilian Consumer Code (CDC) Alignment\n\nBrazilian Consumer Code (CDC) Alignment\nAll policies comply with Law 8.078/1990\nRight to refund within 7 days (online purchases)\nClear pricing, no hidden fees\nProhibited: Abusive clauses, unilateral changes",
+    "start_char": 7631,
+    "end_char": 7878,
+    "token_count": 34,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::LGPD_(Data_Protection)::0",
+    "document": "seller_performance.md",
+    "section": "LGPD (Data Protection)",
+    "text": "LGPD (Data Protection)\n\nLGPD (Data Protection)\nSeller access to buyer data: Order fulfillment only\nData retention: 5 years post-order (tax compliance)\nBuyer right to deletion: After legal retention period",
+    "start_char": 7851,
+    "end_char": 8055,
+    "token_count": 29,
+    "keywords": []
+  },
+  {
+    "chunk_id": "seller_performancemd::Tax_Compliance::0",
+    "document": "seller_performance.md",
+    "section": "Tax Compliance",
+    "text": "Tax Compliance\n\nTax Compliance\nNF-e emission: Mandatory for all B2C sales\nICMS/ST: Seller responsible for correct calculation\nSimples Nacional: Verified monthly for eligible sellers",
+    "start_char": 8043,
+    "end_char": 8224,
+    "token_count": 24,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Standard_Packaging::0",
+    "document": "shipping_guidelines.md",
+    "section": "Standard Packaging",
+    "text": "Standard Packaging\n\nStandard Packaging\nBox dimensions: Must fit product with 5cm clearance on all sides\nWeight limit: Maximum 30kg per box (heavier items require palletization)\nSealing: Minimum 3 strips of packing tape (bottom, top, seams)\nLabeling: Shipping label on largest face, barcode visible, no tape over barcode",
+    "start_char": 217,
+    "end_char": 536,
+    "token_count": 47,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Fragile_Items::0",
+    "document": "shipping_guidelines.md",
+    "section": "Fragile Items",
+    "text": "Fragile Items\n\nFragile Items\nInner cushioning: Minimum 5cm bubble wrap or foam on all sides\nDouble boxing: Required for glass, ceramics, electronics\nOrientation arrows: \"This Side Up\" labels on 2 opposite faces\nFragile stickers: Minimum 4 stickers (top, bottom, 2 sides)",
+    "start_char": 546,
+    "end_char": 816,
+    "token_count": 41,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Liquids_&_Powders::0",
+    "document": "shipping_guidelines.md",
+    "section": "Liquids & Powders",
+    "text": "Liquids & Powders\n\nLiquids & Powders\nPrimary container: Leak-proof with screw cap + security seal\nSecondary containment: Sealed plastic bag (zip-lock or heat-sealed)\nAbsorbent material: Sufficient to absorb 110% of liquid volume\nOrientation: Must ship upright (orientation arrows mandatory)",
+    "start_char": 831,
+    "end_char": 1121,
+    "token_count": 39,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Required_Label_Elements::0",
+    "document": "shipping_guidelines.md",
+    "section": "Required Label Elements",
+    "text": "Required Label Elements\n\nRequired Label Elements\nShipping label (carrier-provided or Olist template)\nOrder ID (large font, top-right of label)\nSeller ID (below order ID)\nHandling icons (fragile, this side up, keep dry, heavy)\nReturn address (bottom-left, seller's registered address)",
+    "start_char": 1155,
+    "end_char": 1438,
+    "token_count": 39,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Barcode_Requirements::0",
+    "document": "shipping_guidelines.md",
+    "section": "Barcode Requirements",
+    "text": "Barcode Requirements\n\nBarcode Requirements\nFormat: Code 128 or QR Code\nSize: Minimum 25mm × 25mm (QR) or 50mm × 15mm (Code 128)\nQuiet zone: 4mm white space on all sides\nPrint quality: Minimum 300 DPI, high contrast",
+    "start_char": 1454,
+    "end_char": 1668,
+    "token_count": 37,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Prohibited_(Cannot_Ship)::0",
+    "document": "shipping_guidelines.md",
+    "section": "Prohibited (Cannot Ship)",
+    "text": "Prohibited (Cannot Ship)\n\nProhibited (Cannot Ship)\nWeapons, ammunition, explosives\nFlammable liquids/gases (except approved cosmetics ≤100ml)\nIllegal substances, controlled drugs\nLive animals (except approved pet supplies)\nPerishable foods requiring refrigeration\nCounterfeit goods\nItems violating intellectual property",
+    "start_char": 1710,
+    "end_char": 2029,
+    "token_count": 35,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Restricted_(Special_Handling_Required)::0",
+    "document": "shipping_guidelines.md",
+    "section": "Restricted (Special Handling Required)",
+    "text": "Restricted (Special Handling Required)\n\nRestricted (Special Handling Required)\nLithium batteries: Must comply with IATA PI 965-967, max 100Wh\nAerosols: Max 500ml per container, flammable warning label\nAlcohol: Max 70% ABV, special license required, adult signature\nSharp objects: Blades must be sheathed, blunt tips\nMagnets: Strong magnets require magnetic shielding\nMedical devices: ANVISA registration required",
+    "start_char": 2023,
+    "end_char": 2435,
+    "token_count": 54,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Base_Freight_Formula::0",
+    "document": "shipping_guidelines.md",
+    "section": "Base Freight Formula",
+    "text": "Base Freight Formula\n\nBase Freight Formula\n`\nFreight = Base Rate (by distance) + Weight Surcharge + Volume Surcharge + Handling Fees\n`",
+    "start_char": 2461,
+    "end_char": 2595,
+    "token_count": 23,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Distance_Tiers_(from_seller_CEP_to_customer_CEP)::0",
+    "document": "shipping_guidelines.md",
+    "section": "Distance Tiers (from seller CEP to customer CEP)",
+    "text": "Distance Tiers (from seller CEP to customer CEP)\n\nDistance Tiers (from seller CEP to customer CEP)\n| Tier | Distance | Base Rate |\n|------|----------|-----------|\n| Local | Same metro area | R$ 8.00 |\n| Regional | Same state | R$ 15.00 |\n| Interstate | Neighboring state | R$ 25.00 |\n| Long Distance | Non-neighboring | R$ 35.00 |\n| Remote | North/Northeast interior | R$ 55.00 |",
+    "start_char": 2583,
+    "end_char": 2962,
+    "token_count": 71,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Weight_Surcharges::0",
+    "document": "shipping_guidelines.md",
+    "section": "Weight Surcharges",
+    "text": "Weight Surcharges\n\nWeight Surcharges\n| Weight | Surcharge |\n|--------|-----------|\n| 0-0.5kg | R$ 0.00 |\n| 0.5-1kg | R$ 3.00 |\n| 1-3kg | R$ 8.00 |\n| 3-5kg | R$ 15.00 |\n| 5-10kg | R$ 25.00 |\n| 10-20kg | R$ 40.00 |\n| 20-30kg | R$ 60.00 |\n| >30kg | Pallet rate (quote required) |",
+    "start_char": 2918,
+    "end_char": 3194,
+    "token_count": 60,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Volume_Surcharge_(Dimensional_Weight)::0",
+    "document": "shipping_guidelines.md",
+    "section": "Volume Surcharge (Dimensional Weight)",
+    "text": "Volume Surcharge (Dimensional Weight)\n\nVolume Surcharge (Dimensional Weight)\nDim factor: 6000 (cm³/kg)\nDim weight = (L × W × H) / 6000\nChargeable weight = max(actual weight, dim weight)\nApplies when dim weight > actual weight × 1.5",
+    "start_char": 3181,
+    "end_char": 3412,
+    "token_count": 38,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Handling_Fees::0",
+    "document": "shipping_guidelines.md",
+    "section": "Handling Fees",
+    "text": "Handling Fees\n\nHandling Fees\nFragile handling: +R$ 5.00\nSignature required: +R$ 3.00\nInsurance > R$ 500: 1% of declared value\nRemote area delivery: +25% base rate\nSaturday delivery: +R$ 10.00 (where available)",
+    "start_char": 3399,
+    "end_char": 3608,
+    "token_count": 32,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Coverage_Tiers::0",
+    "document": "shipping_guidelines.md",
+    "section": "Coverage Tiers",
+    "text": "Coverage Tiers\n\nCoverage Tiers\n| Tier | Max Coverage | Cost (% of value) |\n|------|--------------|-------------------|\n| Basic | R$ 500 | Free (included) |\n| Standard | R$ 5,000 | 0.8% |\n| Premium | R$ 50,000 | 1.2% |\n| Enterprise | R$ 200,000 | 1.5% (requires approval) |",
+    "start_char": 3652,
+    "end_char": 3924,
+    "token_count": 51,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Claims_Process::0",
+    "document": "shipping_guidelines.md",
+    "section": "Claims Process",
+    "text": "Claims Process\n\nClaims Process\nCustomer reports damage/loss within 48 hours of delivery\nPhotos required: packaging, damage, shipping label\nSeller submits claim within 7 days\nCarrier inspects (if damage) or investigates (if loss)\nResolution within 15 business days\nPayout to seller (seller refunds customer)",
+    "start_char": 3914,
+    "end_char": 4220,
+    "token_count": 43,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Primary_Carriers::0",
+    "document": "shipping_guidelines.md",
+    "section": "Primary Carriers",
+    "text": "Primary Carriers\n\nPrimary Carriers\nCorreios: National coverage, all CEPs, standard + express\nJadlog: Strong in Southeast/South, B2B focus\nLoggi: Tech-enabled, strong in metro areas\nTotal Express: Regional specialist, North/Northeast",
+    "start_char": 4248,
+    "end_char": 4480,
+    "token_count": 29,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Carrier_Selection_Logic::0",
+    "document": "shipping_guidelines.md",
+    "section": "Carrier Selection Logic",
+    "text": "Carrier Selection Logic\n\nCarrier Selection Logic\nCustomer preference (if specified at checkout)\nLowest cost for SLA tier (standard/express)\nCarrier performance score (on-time %, damage rate)\nSeller contract (if exclusive agreement)",
+    "start_char": 4492,
+    "end_char": 4723,
+    "token_count": 30,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Customer-Initiated_Returns::0",
+    "document": "shipping_guidelines.md",
+    "section": "Customer-Initiated Returns",
+    "text": "Customer-Initiated Returns\n\nCustomer-Initiated Returns\nWindow: 30 days from delivery (7 days for perishables)\nFreight: Customer pays return freight (except defective items)\nLabel: Olist provides prepaid return label\nCondition: Item must be unused, original packaging, all accessories",
+    "start_char": 4753,
+    "end_char": 5036,
+    "token_count": 36,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Seller-Initiated_Returns_(Recall_Quality)::0",
+    "document": "shipping_guidelines.md",
+    "section": "Seller-Initiated Returns (Recall/Quality)",
+    "text": "Seller-Initiated Returns (Recall/Quality)\n\nSeller-Initiated Returns (Recall/Quality)\nFreight: Seller pays all freight\nTimeline: 5 business days to provide return label\nRefund: Full refund (item + original freight) within 3 days of receipt",
+    "start_char": 5038,
+    "end_char": 5276,
+    "token_count": 31,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Documentation_Required::0",
+    "document": "shipping_guidelines.md",
+    "section": "Documentation Required",
+    "text": "Documentation Required\n\nDocumentation Required\nCommercial Invoice (3 copies): Value, HS code, origin country\nPacking List: Itemized contents, weights, dimensions\nCertificate of Origin (if preferential tariff)\nExport License (for restricted categories)",
+    "start_char": 5284,
+    "end_char": 5535,
+    "token_count": 30,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Customs_Value_Declaration::0",
+    "document": "shipping_guidelines.md",
+    "section": "Customs Value Declaration",
+    "text": "Customs Value Declaration\n\nCustoms Value Declaration\nDeclared value = Item price + domestic freight\nUnder-declaration penalty: 100% of difference + seizure risk\nGift threshold: R$ 250 (varies by destination country)",
+    "start_char": 5545,
+    "end_char": 5760,
+    "token_count": 30,
+    "keywords": []
+  },
+  {
+    "chunk_id": "shipping_guidelinesmd::Prohibited_International::0",
+    "document": "shipping_guidelines.md",
+    "section": "Prohibited International",
+    "text": "Prohibited International\n\nProhibited International\nAll domestic prohibited items\nLithium batteries > 100Wh (most countries)\nAerosols (most air carriers)\nAlcohol > 24% ABV (many countries)\nPlant/animal products (phytosanitary cert required)",
+    "start_char": 5757,
+    "end_char": 5996,
+    "token_count": 29,
+    "keywords": []
+  }
+]
